@@ -1,6 +1,8 @@
 # WebCodecs Audio Visualizer Starter (Zero-WASM, Zero-COOP/COEP)
 
-Zero-dependency JavaScript building blocks for **offline 4–10× real-time browser audio visualization**, **0.0 ms beat-synced WebCodecs MP4 AAC export**, and **true 32-bit RGBA transparent video & Cricut-ready SVG export**, extracted from the production engine behind [**Audio Visualizer Online**](https://audiovisualizeronline.com/).
+Zero-dependency JavaScript building blocks for **offline 4–10× real-time browser audio visualization**, **0.0 ms beat-synced WebCodecs MP4 AAC export**, **true 32-bit RGBA transparent video & Cricut-ready SVG export**, and **1080×1920 TikTok/Reels/Shorts Safe-Zone PNG overlay generation**, extracted from the production engine behind [**Audio Visualizer Online**](https://audiovisualizeronline.com/).
+
+> **Live Interactive Playground (GitHub Pages):** https://soler-yang.github.io/webcodecs-audio-visualizer-starter/ — probe your browser's WebCodecs H.264/AAC & VP9 Alpha support and download crisp transparent `1080×1920` Safe-Zone PNG guides for Premiere Pro, CapCut, and DaVinci Resolve.
 
 ## Why Zero-WASM & Zero-COOP/COEP?
 
@@ -18,6 +20,7 @@ This starter kit runs deterministic DSP, container sync patching, and multi-form
 | `src/muxer-mov-png.js` | Pure-JS **lossless 32-bit RGBA QuickTime `.mov`** container writer (`ftyp qt  `, `png ` depth 32, `fiel`, `pasp 1:1`, `edts/elst`, `co64` + 48 kHz 16-bit PCM `sowt`) for Premiere Pro, After Effects, DaVinci Resolve & FFmpeg | 0 deps |
 | `src/muxer-gif.js` | Pure-JS **transparent GIF89a LZW encoder** with transparent palette index (`255`) and `disposal=2` frame clearing | 0 deps |
 | `src/exporter-svg.js` | Exact clip-window 240-bin **vector SVG soundwave** generator (`bars`, `mirror`, `radial`, `line`) with automatic **flat-fill Cricut / plotter mode** (strips `<linearGradient>` `<defs>` when primary & secondary colors match) | 0 deps |
+| `src/safe-zone-specs.js` | **New in v2.0.0:** Official `1080×1920` (`9:16`) TikTok, Instagram Reels (`14/35/6%`), YouTube Shorts, and Universal Safe-Zone coordinate calculator + live GitHub Pages transparent PNG generator (`docs/index.html`) | 0 deps |
 
 See **[`docs/SPECS.md`](./docs/SPECS.md)** for full container specs covering the 44 ms Chrome WebCodecs AAC priming fix, NLE alpha format compatibility (including modern macOS AVFoundation / Final Cut Pro `'png '` decoding caveats), Spotify Canvas `608×1080` (`3–8s`) rules, and flat-fill plotter SVGs.
 
